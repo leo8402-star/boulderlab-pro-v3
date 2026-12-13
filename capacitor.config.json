@@ -1,0 +1,8 @@
+{
+  "appId": "com.leo.boulderlabprov3",
+  "appName": "boulderlab-pro-v3",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
